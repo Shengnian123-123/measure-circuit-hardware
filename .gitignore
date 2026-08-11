@@ -1,0 +1,9 @@
+# Multisim temporary and backup files
+*.bak
+*.tmp
+*.autosave
+~*
+
+# Operating-system files
+Thumbs.db
+Desktop.ini
